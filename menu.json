@@ -1,0 +1,35 @@
+{
+  "currency": "INR",
+  "sections": {
+    "Coffee": [
+      {"id": "espresso", "name": "Espresso", "price": 180, "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600"},
+      {"id": "latte", "name": "Latte", "price": 220, "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600"},
+      {"id": "cappuccino", "name": "Cappuccino", "price": 220, "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?q=80&w=600"},
+      {"id": "americano", "name": "Americano", "price": 200, "image": "https://images.unsplash.com/photo-1503481766315-7a586b20f66d?q=80&w=600"},
+      {"id": "mocha", "name": "Mocha", "price": 250, "image": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?q=80&w=600"},
+      {"id": "macchiato", "name": "Macchiato", "price": 240, "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600"},
+      {"id": "irish", "name": "Irish Coffee", "price": 260, "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600"},
+      {"id": "coldbrew", "name": "Cold Brew", "price": 230, "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600"}
+    ],
+    "Tea": [
+      {"id": "blacktea", "name": "Black Tea", "price": 120, "image": "https://images.unsplash.com/photo-1509869175650-a1d97972541a?q=80&w=600"},
+      {"id": "greentea", "name": "Green Tea", "price": 140, "image": "https://images.unsplash.com/photo-1576014124627-1981d96b4703?q=80&w=600"},
+      {"id": "masalachai", "name": "Masala Chai", "price": 160, "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600"},
+      {"id": "lemontea", "name": "Lemon Tea", "price": 150, "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=600"},
+      {"id": "icedtea", "name": "Iced Tea", "price": 170, "image": "https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?q=80&w=600"},
+      {"id": "gingertea", "name": "Ginger Tea", "price": 160, "image": "https://images.unsplash.com/photo-1546842931-886c185b4c8c?q=80&w=600"},
+      {"id": "herbal", "name": "Herbal Tea", "price": 180, "image": "https://images.unsplash.com/photo-1600948836100-d9b3061d87eb?q=80&w=600"},
+      {"id": "oolong", "name": "Oolong Tea", "price": 200, "image": "https://images.unsplash.com/photo-1587734195503-904fca47e0e9?q=80&w=600"}
+    ],
+    "Snacks": [
+      {"id": "croissant", "name": "Butter Croissant", "price": 160, "image": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?q=80&w=600"},
+      {"id": "muffin", "name": "Blueberry Muffin", "price": 180, "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600"},
+      {"id": "sandwich", "name": "Grilled Sandwich", "price": 200, "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=600"},
+      {"id": "brownie", "name": "Chocolate Brownie", "price": 190, "image": "https://images.unsplash.com/photo-1587668178277-295251f900ce?q=80&w=600"},
+      {"id": "cookie", "name": "Choco Chip Cookie", "price": 150, "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=600"},
+      {"id": "bagel", "name": "Cinnamon Bagel", "price": 170, "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=600"},
+      {"id": "toast", "name": "Garlic Toast", "price": 160, "image": "https://images.unsplash.com/photo-1604335399105-1b5f04e70db8?q=80&w=600"},
+      {"id": "donut", "name": "Iced Donut", "price": 180, "image": "https://images.unsplash.com/photo-1599785209793-3255b77e3f0b?q=80&w=600"}
+    ]
+  }
+}

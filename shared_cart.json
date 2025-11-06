@@ -1,0 +1,10 @@
+{
+  "Espresso": {
+    "price": 180,
+    "qty": 1
+  },
+  "Latte": {
+    "price": 220,
+    "qty": 1
+  }
+}
