@@ -5,6 +5,7 @@ It allows users to chat naturally, browse a live café menu, and place collabora
 
 This project demonstrates an end-to-end Generative AI application integrating natural language understanding, dynamic UI rendering, and shared-state synchronization between multiple users.
 
+Live Demo Link -  https://huggingface.co/spaces/Himanshu008/CoffeeBot
 ---
 
 ## Features
